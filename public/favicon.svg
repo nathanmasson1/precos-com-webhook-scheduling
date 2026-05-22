@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">Preço Justo</title>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1877e6"/>
+      <stop offset="1" stop-color="#0b63ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M18 34h28" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M22 24h20" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.88"/>
+  <path d="M24 44h16" stroke="#a7eadb" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="46" cy="24" r="5" fill="#f4b740"/>
+</svg>

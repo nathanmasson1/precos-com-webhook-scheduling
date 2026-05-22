@@ -1,0 +1,49 @@
+{
+  "name": "Preço Justo",
+  "description": "Guias, comparativos e curadoria para comprar melhor pagando o preço certo.",
+  "url": "https://precojusto.com.br",
+  "author": "Preço Justo",
+  "language": "pt-BR",
+  "logo": "/images/logo-principal.svg",
+  "footerLogo": "/images/logo-principal-claro.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "PJ",
+  "ctaText": "Ver ofertas",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#0b63ce",
+    "accent": "#10a37f",
+    "font": "outfit",
+    "dark": "#102033"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@precojusto.com.br",
+    "phone": "",
+    "address": "",
+    "name": ""
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Preço Justo",
+    "description": "Guias, comparativos e curadoria para comprar melhor pagando o preço certo."
+  }
+}

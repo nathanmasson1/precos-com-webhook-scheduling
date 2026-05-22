@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheca o Preço Justo, um blog de guias, reviews e comparativos para comprar melhor.",
+    "image": "/images/blog/compras-online.jpg"
+  },
+  "hero": {
+    "label": "Sobre nos",
+    "title": "Um guia para comprar",
+    "titleAccent": "com mais criterio",
+    "subtitle": "Criamos guias simples e organizados para ajudar voce a transformar pesquisa em decisao segura."
+  },
+  "story": {
+    "label": "Nossa historia",
+    "title": "Pesquisa clara para",
+    "titleAccent": "compras mais inteligentes",
+    "paragraphs": [
+      "Comprar bem envolve preco, necessidade real, garantia, reputacao da loja e comparacao honesta. O Preço Justo nasceu para deixar esse caminho mais simples.",
+      "Falamos sobre produtos, aplicativos, tecnologia, casa e rotina com foco no que ajuda a decidir melhor.",
+      "Nosso compromisso e destacar custo-beneficio real, sem transformar qualquer desconto em recomendacao."
+    ],
+    "stats": [
+      {
+        "number": "24h",
+        "label": "curadoria"
+      },
+      {
+        "number": "40+",
+        "label": "guias essenciais"
+      },
+      {
+        "number": "5",
+        "label": "criterios editoriais"
+      },
+      {
+        "number": "100%",
+        "label": "curadoria"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que nos guia",
+    "subtitle": "Cada conteudo nasce para simplificar decisoes e respeitar seu dinheiro.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Preco com contexto",
+        "text": "Oferta boa precisa fazer sentido em qualidade, utilidade, garantia e momento de compra."
+      },
+      {
+        "number": "02",
+        "title": "Clareza sem excesso",
+        "text": "Preferimos listas uteis, linguagem direta e criterios que ajudam na decisao real."
+      },
+      {
+        "number": "03",
+        "title": "Curadoria responsavel",
+        "text": "Conteudo informativo nao substitui conferir preco, disponibilidade, prazo e condicoes na loja."
+      },
+      {
+        "number": "04",
+        "title": "Economia consciente",
+        "text": "Ajudamos a separar compra necessaria, oportunidade real e impulso disfarcado de desconto."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Jornada",
+    "title": "Fases que acompanhamos",
+    "items": [
+      {
+        "year": "Pesquisa",
+        "title": "Entender a necessidade",
+        "text": "Uso real, prioridade, faixa de preco e alternativas antes de olhar a vitrine."
+      },
+      {
+        "year": "Comparacao",
+        "title": "Colocar opcoes lado a lado",
+        "text": "Recursos, reputacao, garantia e custo total comparados com clareza."
+      },
+      {
+        "year": "Oferta",
+        "title": "Identificar o preco justo",
+        "text": "Desconto, prazo, frete e condicoes avaliados antes da recomendacao."
+      },
+      {
+        "year": "Compra",
+        "title": "Decidir sem pressa",
+        "text": "Escolha final com menos ruido e mais confianca no custo-beneficio."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vamos comprar melhor",
+    "titleAccent": "sem pagar a mais?",
+    "text": "Explore os guias e encontre escolhas inteligentes para sua proxima compra.",
+    "ctaPrimary": {
+      "text": "Ver guias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

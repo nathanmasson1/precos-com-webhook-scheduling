@@ -1,0 +1,80 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o Preço Justo para sugestoes de pauta, parcerias ou duvidas sobre guias de compra.",
+    "image": "/images/blog/compras-online.jpg"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "conosco",
+    "subtitle": "Tem uma pauta, produto, duvida ou proposta de parceria alinhada a compras inteligentes? Vamos conversar."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@precojusto.com.br",
+      "description": "Respondemos assim que possivel."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+      "title": "Instagram",
+      "detail": "@precojusto",
+      "description": "Guias, achados e ideias para comprar melhor."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulario abaixo e retornaremos o mais breve possivel.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestao de pauta"
+      },
+      {
+        "value": "duvida",
+        "label": "Duvida sobre compra"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Sua mensagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Vocês vendem produtos?",
+        "a": "Nao. O blog traz referencias e criterios de escolha, mas a compra sempre acontece na loja indicada."
+      },
+      {
+        "q": "Posso sugerir um tema?",
+        "a": "Sim. Sugestoes de produtos, categorias, reviews e comparativos sao muito bem-vindas."
+      },
+      {
+        "q": "Como escolhem uma oferta?",
+        "a": "Avaliamos preco, reputacao, utilidade, garantia e clareza da loja antes de destacar uma recomendacao."
+      },
+      {
+        "q": "Fazem parcerias com marcas?",
+        "a": "Sim, desde que a parceria respeite a independencia editorial e tenha afinidade com compras conscientes."
+      }
+    ]
+  }
+}

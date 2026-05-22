@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Preço Justo</title>
+  <desc id="logo-desc">Logo claro do Preço Justo para fundos escuros.</desc>
+  <defs>
+    <linearGradient id="mark-bg" x1="10" y1="10" x2="82" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2991ff"/>
+      <stop offset="1" stop-color="#0b63ce"/>
+    </linearGradient>
+    <linearGradient id="check-bg" x1="54" y1="22" x2="84" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19d8aa"/>
+      <stop offset="1" stop-color="#10a37f"/>
+    </linearGradient>
+  </defs>
+
+  <g>
+    <path d="M14 21.5C14 14.6 19.6 9 26.5 9h38.3c3.6 0 7 1.5 9.4 4.2l10.6 11.6c2.1 2.3 3.2 5.2 3.2 8.3v36.4C88 76.4 82.4 82 75.5 82h-49C19.6 82 14 76.4 14 69.5v-48Z" fill="url(#mark-bg)"/>
+    <circle cx="69" cy="27" r="5.5" fill="#fff6df" opacity="0.95"/>
+    <path d="M31 51.5h25.5" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M31 36.5h18" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.88"/>
+    <rect x="54" y="48" width="32" height="28" rx="8" fill="url(#check-bg)"/>
+    <path d="M63.5 62.2 68.4 67l9.8-11" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <text x="108" y="45" fill="#ffffff" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0">
+      Preço
+    </text>
+    <text x="108" y="74" fill="#a7eadb" font-family="Outfit, Segoe UI, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="0">
+      Justo
+    </text>
+    <path d="M215 67h118" stroke="#76aef4" stroke-width="4" stroke-linecap="round" opacity="0.82"/>
+    <circle cx="348" cy="67" r="5" fill="#f4b740"/>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "badge": "Comparativos, ofertas e escolhas inteligentes",
+    "title": "Compre melhor pagando o preço justo",
+    "subtitle": "O Preço Justo organiza guias, reviews e comparativos para voce entender o que vale a pena antes de fechar a compra.",
+    "ctaPrimary": {
+      "text": "Ver ofertas",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Como avaliamos",
+      "href": "/sobre"
+    },
+    "image": "/images/blog/compras-online.jpg",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "curadoria ativa"
+      },
+      {
+        "number": "50+",
+        "label": "guias e reviews"
+      },
+      {
+        "number": "100%",
+        "label": "foco no custo-beneficio"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "9",
+        "suffix": "+",
+        "label": "categorias analisadas",
+        "detail": "casa, tecnologia e rotina"
+      },
+      {
+        "number": "50",
+        "suffix": "+",
+        "label": "guias publicados",
+        "detail": "comparativos simples de consultar"
+      },
+      {
+        "number": "5",
+        "suffix": "",
+        "label": "criterios de compra",
+        "detail": "preco, qualidade, uso, garantia e suporte"
+      },
+      {
+        "number": "24h",
+        "suffix": "",
+        "label": "alerta de oportunidade",
+        "detail": "para comprar na hora certa"
+      }
+    ],
+    "brands": [
+      "Casa",
+      "Tecnologia",
+      "Produtividade",
+      "Eletros",
+      "Apps",
+      "Ofertas"
+    ]
+  },
+  "postsGrid": {
+    "label": "Guias de compra",
+    "title": "Escolhas boas sem pagar a mais",
+    "subtitle": "Reviews e comparativos pensados para separar oferta real de impulso, com linguagem direta e foco no custo-beneficio.",
+    "limit": 6,
+    "ctaText": "Ver todos os guias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Preço Justo",
+    "title": "Curadoria clara para",
+    "titleAccent": "decidir com seguranca",
+    "text1": "O Preço Justo nasceu para transformar pesquisa de compra em uma decisao mais simples, objetiva e transparente.",
+    "text2": "Aqui, preco, qualidade, recursos e uso real aparecem lado a lado para voce entender quando uma oferta realmente compensa.",
+    "ctaPrimary": {
+      "text": "Nossa metodologia",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Comparativos diretos",
+        "description": "Produtos lado a lado para mostrar diferencas relevantes sem enrolacao."
+      },
+      {
+        "number": "02",
+        "title": "Custo-beneficio real",
+        "description": "Preco baixo importa, mas so quando qualidade, garantia e uso fazem sentido."
+      },
+      {
+        "number": "03",
+        "title": "Compra sem pressa",
+        "description": "Guias para escolher melhor, evitar impulso e aproveitar oportunidades de verdade."
+      }
+    ]
+  }
+}

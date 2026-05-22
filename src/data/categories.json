@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Estilo",
+    "slug": "vestidos-de-noiva",
+    "description": "Achados e guias para comprar melhor em moda e estilo"
+  },
+  {
+    "name": "Beleza",
+    "slug": "beleza-da-noiva",
+    "description": "Produtos de cuidado pessoal com foco em custo-beneficio"
+  },
+  {
+    "name": "Casa",
+    "slug": "decoracao",
+    "description": "Itens para casa, organizacao e rotina com bom preco"
+  },
+  {
+    "name": "Planejamento",
+    "slug": "planejamento",
+    "description": "Listas, criterios e comparativos para planejar compras"
+  },
+  {
+    "name": "Servicos",
+    "slug": "fornecedores",
+    "description": "Dicas para escolher marcas, lojas, garantias e servicos"
+  },
+  {
+    "name": "Viagem",
+    "slug": "lua-de-mel",
+    "description": "Produtos e ideias para viajar pagando melhor"
+  }
+]
